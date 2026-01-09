@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Farm2Home – Seller Process</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial;}
+body{background:#eef3f2;}
+header{background:#177252;color:#fff;padding:20px;text-align:center;}
+.logo-header{
+    display: flex;
+    justify-self: center;
+}
+.container{
+  max-width:520px;margin:20px auto;background:#fff;
+  padding:20px;border-radius:10px;
+  box-shadow:0 4px 10px rgba(0,0,0,.1);
+}
+h3{text-align:center;color:#177252;margin-bottom:15px;}
+label{display:block;margin-top:10px;font-weight:bold;}
+input,select,textarea{
+  width:100%;padding:10px;margin-top:5px;
+  border:1px solid #ccc;border-radius:6px;
+}
+input[readonly]{background:#f1f1f1;font-weight:bold;color:#177252;}
+button{
+  width:100%;padding:12px;margin-top:15px;
+  background:#177252;color:#fff;border:none;
+  border-radius:6px;font-size:16px;cursor:pointer;
+}
+button:hover{background:#125a40;}
+.status{text-align:center;margin-top:10px;font-weight:bold;}
+.step{display:none;}
+.step.active{display:block;}
+</style>
+</head>
+
+<body>
+<header>
+    <div class="logo-header">
+        <img src="/frontend/assests/logo/farm2home-logo.png" alt="" height="50">
+    </div>
+<h2>🧑‍🌾 Farm2Home Seller Process</h2>
+<p>Complete 4-Step Flow</p>
+</header>
+
+<div class="container">
+
+<!-- STEP 1 -->
+<div class="step active" id="step1">
+<h3>Step-1: Submit Product</h3>
+
+<label>Product</label>
+<select id="product" onchange="showPrice()">
+<option value="">Select</option>
+<option value="Tomato">Tomato</option>
+<option value="Onion">Onion</option>
+<option value="Potato">Potato</option>
+</select>
+
+<label>Market Price (₹ / Kg)</label>
+<input type="text" id="price" readonly>
+
+<label>You want to sell in</label>
+<select id="unit">
+  <option value="">Select Unit</option>
+  <option value="Kg">Kilograms (Kg)</option>
+  <option value="Ton">Tons</option>
+  <option value="Bunch">Bunch</option>
+</select>
+
+<label>Quantity</label>
+<input type="number" id="qty" placeholder="Enter quantity">
+
+
+<label>Mobile Number</label>
+<input type="tel" id="mobile">
+
+<label>Address</label>
+<textarea id="address" rows="3"></textarea>
+
+<button onclick="submitStep1()">Submit Step-1</button>
+<p class="status" id="s1"></p>
+</div>
+
+<!-- STEP 2 -->
+<div class="step" id="step2">
+<h3>Step-2: OTP Verification</h3>
+
+<label>Enter OTP</label>
+<input type="number" id="otpInput">
+
+<button onclick="verifyOTP()">Verify OTP</button>
+
+<p class="status" id="s2"></p>
+</div>
+
+<!-- STEP 3 -->
+<div class="step" id="step3">
+<h3>Step-3: Officer Visit & Inspection</h3>
+<p>Company officers visited your village and inspected the product.</p>
+
+<button onclick="approveProduct()">Approve Product</button>
+<p class="status" id="s3"></p>
+</div>
+
+<!-- STEP 4 -->
+<div class="step" id="step4">
+<h3>Step-4: Company Purchase</h3>
+<p>Your product is approved.</p>
+
+<button onclick="purchase()">Company Buys Product</button>
+<p class="status" id="s4"></p>
+</div>
+
+</div>
+
+<script>
+const marketPrices={Tomato:20,Onion:18,Potato:25};
+let generatedOTP;
+let visitDate;
+
+function showPrice(){
+  price.value = product.value ? "₹ " + marketPrices[product.value] : "";
+}
+
+function submitStep1(){
+  generatedOTP = Math.floor(1000 + Math.random()*9000);
+
+  // officer visit date (after 3 days)
+  let d = new Date();
+  d.setDate(d.getDate()+3);
+  visitDate = d.toDateString();
+
+  alert("OTP sent to mobile: " + generatedOTP);
+
+  s1.innerText="Step-1 completed ✔ OTP sent to your mobile";
+  showStep(2);
+}
+
+function verifyOTP(){
+  if(otpInput.value == generatedOTP){
+    s2.innerText =
+      "OTP Verified ✔ Message sent: Our officers will come to your village on " + visitDate;
+    showStep(3);
+  }else{
+    alert("Invalid OTP ❌");
+  }
+}
+
+function approveProduct(){
+  s3.innerText="Product Approved by Officer ✔";
+  showStep(4);
+}
+
+function purchase(){
+  s4.innerText="🎉 Company purchased your product successfully";
+}
+
+function showStep(n){
+  document.querySelectorAll(".step").forEach(s=>s.classList.remove("active"));
+  document.getElementById("step"+n).classList.add("active");
+}
+</script>
+
+</body>
+</html>

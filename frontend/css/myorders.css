@@ -1,0 +1,178 @@
+/* ===============================
+   RESET + BASE
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #f1f3f6;
+  padding: 20px;
+  color: #212121;
+}
+
+/* ===============================
+   HEADER
+================================ */
+.orders-header {
+  background: rgb(23, 114, 82);
+  color: #fff;
+  text-align: center;
+  padding: 18px;
+  font-size: 22px;
+  font-weight: 600;
+  border-radius: 8px;
+  margin-bottom: 25px;
+}
+
+/* ===============================
+   ORDERS CONTAINER
+================================ */
+#ordersContainer {
+  max-width: 900px;
+  margin: auto;
+}
+
+/* ===============================
+   ORDER CARD
+================================ */
+.order-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 18px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.order-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+}
+
+/* ===============================
+   ORDER HEADER
+================================ */
+.order-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 8px;
+}
+
+.order-id {
+  font-weight: 600;
+  color: #2874f0; /* Flipkart blue */
+  font-size: 14px;
+}
+
+.order-status {
+  font-size: 13px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  background: #e8f5e9;
+  color: #2e7d32;
+  font-weight: 500;
+}
+
+/* ===============================
+   ORDER DATE
+================================ */
+.order-date {
+  font-size: 13px;
+  color: #777;
+  margin-bottom: 10px;
+}
+
+/* ===============================
+   ORDER ITEMS
+================================ */
+.order-item {
+  display: flex;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.order-item:last-child {
+  border-bottom: none;
+}
+
+.order-item img {
+  width: 70px;
+  height: 70px;
+  border-radius: 8px;
+  object-fit: cover;
+  margin-right: 15px;
+  background: #fafafa;
+}
+
+.order-item h4 {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.order-item p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* ===============================
+   ORDER TOTAL
+================================ */
+.order-total {
+  text-align: right;
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 12px;
+  color: #000;
+}
+
+/* ===============================
+   EMPTY STATE
+================================ */
+.empty-orders {
+  background: #fff;
+  border-radius: 10px;
+  padding: 60px 20px;
+  text-align: center;
+  color: #777;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.empty-orders h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.empty-orders p {
+  font-size: 14px;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+
+  .order-card {
+    padding: 15px;
+  }
+
+  .order-item img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .order-total {
+    font-size: 15px;
+  }
+}

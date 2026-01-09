@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Registration Form</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="/frontend/css/registration.css" />
+</head>
+<body>
+  <div class="page-bg">
+    <a href="home.html"><button class="home">Home</button></a>
+
+    <div class="card">
+      <h2>Registration Form</h2>
+      <p class="subtitle">Join Farm2Home for fresh & organic groceries</p>
+
+      <form id="registerForm">
+        <label>Name</label>
+        <input type="text" id="name" required />
+
+        <label>Email / Phone</label>
+        <input type="text" id="emailPhone" required />
+
+        <label>Select Role <span>*</span></label>
+        <select id="role" required>
+          <option value="">-- Select Role --</option>
+          <option value="customer">Customer</option>
+          <option value="seller">Seller</option>
+        </select>
+
+        <div class="passwords">
+          <div>
+            <label>Create Password</label>
+            <input type="password" id="password" required />
+          </div>
+          <div>
+            <label>Confirm Password</label>
+            <input type="password" id="confirmPassword" required />
+          </div>
+        </div>
+
+        <button type="submit" class="register">Register</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="/frontend/js/registration.js"></script>
+</body>
+</html>

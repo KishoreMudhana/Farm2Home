@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Products | Admin</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/frontend/css/admin.css">
+</head>
+<body>
+
+<div class="admin-container">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h2>Farm2Home</h2>
+    <a href="admin.html">📊 Dashboard</a>
+    <a href="orders.html">📦 Orders</a>
+    <a href="products.html" class="active">🛒 Products</a>
+    <a href="users.html">👥 Users</a>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <!-- HEADER -->
+    <div class="dashboard-header">
+      <h1>Products</h1>
+      <p>Manage all products available on Farm2Home</p>
+    </div>
+
+    <!-- TOP ACTION BAR -->
+    <!-- TOP ACTION BAR -->
+    <section class="top-actions">
+      <input type="text" placeholder="Search product by name / category">
+    
+      <div>
+        <button onclick="openMarketProductModal()">➕ Seller Product</button>
+        <button onclick="openCustomerProductModal()">➕ Customer Product</button>
+      </div>
+    </section>
+
+
+    <!-- SELLER PRODUCTS -->
+    <h2 class="section-title">Seller Submitted Products</h2>    
+
+    <table>
+      <thead>
+        <tr>
+          <th>Seller</th>
+          <th>Product</th>
+          <th>Category</th>
+          <th>Price</th>
+          <th>Stock</th>
+          <th>Status</th>
+          <th>Payment</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="sellerProductsTable"></tbody>
+    </table>
+    <!-- INSPECTION REPORTS -->
+    <h2 class="section-title">Inspection Reports</h2>
+    
+    <table>
+      <thead>
+        <tr>
+          <th>Product</th>
+          <th>Seller</th>
+          <th>Inspection Report</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="inspectionTable"></tbody>
+    </table>
+
+
+    <div id="noInspections" class="empty-orders" style="display:none;">
+      <h3>No inspection reports</h3>
+      <p>Products will appear here after officer inspection.</p>
+    </div>
+
+    <!-- ADMIN ADDED CUSTOMER PRODUCTS -->
+    <h2 class="section-title">Customer Products (Added by Admin)</h2>
+    
+    <table>
+      <thead>
+        <tr>
+          <th>Image</th>
+          <th>Name</th>
+          <th>Category</th>
+          <th>Price</th>
+          <th>Action</th>
+          <th>Edit</th>
+        </tr>
+      </thead>
+      <tbody id="adminCustomerProductsTable"></tbody>
+    </table>
+    
+    <div id="noCustomerProducts" class="empty-orders" style="display:none;">
+      <h3>No customer products found</h3>
+      <p>Add customer products using the button above.</p>
+    </div>
+
+
+    <!-- EMPTY STATE -->
+    <div id="noProducts" class="empty-orders" style="display:none;">
+      <h3>No products found</h3>
+      <p>Add products to start selling on Farm2Home.</p>
+    </div>
+    <div id="marketProductModal" class="modal" style="display:none;">
+      <div class="modal-content">
+        <h3>Add Seller Product</h3>
+        <input id="mpCategory" placeholder="Category">
+        <input id="mpName" placeholder="Product Name">
+        <input id="mpPrice" placeholder="Market Price">
+        <button onclick="saveMarketProduct()">Save</button>
+        <button class="danger-btn" onclick="closeMarketProductModal()">Cancel</button>
+      </div>
+    </div>
+
+
+    <div id="customerProductModal" class="modal" style="display:none;">
+      <div class="modal-content">
+        <h3>Add Customer Product</h3>
+        <input id="cpCategory" placeholder="Category">
+        <input id="cpName" placeholder="Product Name">
+        <input id="cpPrice" placeholder="Customer Price">
+        <input type="file" id="cpImage" accept="image/*">
+        <button onclick="saveCustomerProduct()">Save</button>
+        <button class="danger-btn" onclick="closeCustomerProductModal()">Cancel</button>
+      </div>
+    </div>
+    <div id="editProductModal" class="modal" style="display:none;">
+      <div class="modal-content">
+        <h3>Edit Customer Product</h3>
+    
+        <input id="editCpName" placeholder="Product Name">
+        <input id="editCpCategory" placeholder="Category">
+        <input id="editCpPrice" placeholder="Price">
+    
+        <label>Replace Image (optional):</label>
+        <input type="file" id="editCpImage" accept="image/*">
+    
+        <button onclick="saveEditedCustomerProduct()">Update</button>
+        <button class="danger-btn" onclick="closeEditProductModal()">Cancel</button>
+      </div>
+    </div>
+
+
+  </main>
+
+</div>
+
+<script src="/frontend/js/admin.js"></script>
+</body>
+</html>

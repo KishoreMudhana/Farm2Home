@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wishlist | From2Home</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="/frontend/css/wishlist.css">
+</head>
+<body>
+  <nav>
+      <!-- DESKTOP HEADER -->
+      <div class="desktop-header">
+        <div class="logo">
+          <a href="userhome.html"
+            ><img src="/frontend/assests/logo/farm2home-logo.png" alt="" height="50"
+          /></a>
+        </div>
+        <div class="search-box">
+          <i class="fas fa-search"></i>
+          <input type="text" placeholder="Search products" />
+        </div>
+
+        <div class="icons">
+          <div class="icon user" id="userIcon">
+            <i class="far fa-user"></i>
+            <span>Login</span>
+            <div class="user-dropdown">
+              <a href="#"><i class="far fa-user"></i> My Profile</a>
+              <a href="#"><i class="fas fa-box"></i> My Orders</a>
+              <button onclick="logout()">
+                <i class="fas fa-sign-out-alt"></i> Logout
+              </button>
+            </div>
+          </div>
+          <div class="icon" onclick="location.href='wishlist.html'">
+            <i class="far fa-heart"></i>
+            <span class="count" id="wishlistCount">0</span>
+          </div>
+          <div class="icon" onclick="location.href='cart.html'">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="count" id="cartCount">0</span>
+          </div>
+
+          <div class="icon">
+            <i class="fa-regular fa-circle-question"></i>
+          </div>
+        </div>
+      </div>
+      <!-- MOBILE HEADER -->
+      <div class="mobile-header">
+        <div class="logo">
+          <a href="userhome.html"
+            ><img src="/frontend/assests/logo/farm2home-logo.png" alt="" height="50"
+          /></a>
+        </div>
+        <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+      </div>
+      <!-- MOBILE SEARCH (NEW) -->
+      <div class="mobile-search">
+        <i class="fas fa-search"></i>
+        <input type="text" placeholder="Search products" />
+      </div>
+
+      <!-- MOBILE MENU -->
+      <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-header">
+          <img src="/frontend/assests/logo/farm2home-logo.png" alt="" height="50" />
+          <i class="fas fa-times" id="closeMenu"></i>
+        </div>
+
+        <a href="userhome.html"><i class="fa-solid fa-house"></i> Home</a>
+
+        <a href="userProfile.html"><i class="fa-solid fa-user"></i> My Profile</a>
+        <a href="myorders.html"><i class="fas fa-box"></i> My Orders</a>
+        <a href="wishlist.html"><i class="fa-solid fa-heart"></i> Wishlist</a>
+        <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i> Cart</a>
+        <button onclick="logout()">
+          <i class="fa-solid fa-right-from-bracket"></i> Logout
+        </button>
+      </div>
+
+      <div class="overlay" id="overlay"></div>
+    </nav>
+<div class="cart-header">
+  <div class="category-header">
+    <h2>Shop by Category</h2>
+    <a href="categories.html" class="view-all-btn">View all</a>
+  </div>
+  <div class="categories">
+    <div class="category-card">
+      <a href="vegetable.html">
+        <img src="/frontend/assests/vegetables.jpeg" alt=""  id="image">
+        <h5>Vegetables</h5>
+      </a>
+    </div>
+    <div class="category-card">
+      <img src="/frontend/assests/fruits.png" alt="" id="image">
+      <h5>Fruits</h5>
+    </div>
+    <div class="category-card">
+      <img src="/frontend/assests/Milk&Diary.png" alt="" id="image">
+      <h5>Milk & Dairy</h5>
+    </div>
+    <div class="category-card">
+      <a href="meat.html">
+        <img src="/frontend/assests/chicken-and-meat.png" alt="" id="image">
+        <h5>Chicken & Meat</h5>
+      </a>
+    </div>
+    <div class="category-card">
+      <img src="/frontend/assests/village-special-snack.jpeg" alt="" id="image">
+      <h5>Village Special Snacks</h5>
+    </div>
+  </div>
+</div>
+<div id="wishlistItems"></div>
+<script src="/frontend/js/header.js"></script>
+<script src="/frontend/js/headerCount.js"></script>
+<script src="/frontend/js/wishlist.js"></script>
+<script src="/frontend/js/search.js"></script>
+<script src="/frontend/js/userhome.js"></script>
+
+
+</body>
+</html>

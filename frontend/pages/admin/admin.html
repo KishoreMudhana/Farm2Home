@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard | Farm2Home</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/frontend/css/admin.css">
+</head>
+<body>
+
+<div class="admin-container">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h2>Farm2Home</h2>
+
+    <nav>
+      <a href="admin.html" class="active">📊 Dashboard</a>
+      <a href="orders.html">📦 Orders</a>
+      <a href="products.html">🛒 Products</a>
+      <a href="users.html">👥 Users</a>
+    </nav>
+    <button id="adminLogout">🚪 Logout
+</button>
+
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main">
+
+    <!-- HEADER -->
+    <div class="dashboard-header">
+      <h1>Dashboard</h1>
+      <p>Overview of Farm2Home platform</p>
+    </div>
+
+    <!-- STATS -->
+    <section class="stats-grid">
+
+      <div class="stat-card">
+        <h4>Total Orders</h4>
+        <p id="totalOrders">0</p>
+        <span class="muted">All time</span>
+      </div>
+
+      <div class="stat-card">
+        <h4>Pending Orders</h4>
+        <p id="pendingOrders">0</p>
+        <span class="muted">Awaiting action</span>
+      </div>
+
+      <div class="stat-card">
+        <h4>Total Revenue</h4>
+        <p id="totalRevenue">₹0</p>
+        <span class="muted">Collected</span>
+      </div>
+
+      <div class="stat-card">
+        <h4>Total Users</h4>
+        <p id="totalUsers">0</p>
+        <span class="muted">Customers + Sellers</span>
+      </div>
+
+    </section>
+
+    <!-- RECENT ACTIVITY -->
+    <section class="recent-section">
+      <h2>Recent Activity</h2>
+
+      <div class="activity-card">
+        <p>📦 New orders will appear here</p>
+        <p>👤 New users registration</p>
+        <p>🛒 Product updates</p>
+      </div>
+    </section>
+        <!-- ADMIN PRICING SETTINGS -->
+    <section class="pricing-section">
+      <h2>Pricing Settings</h2>
+
+      <div class="pricing-box">
+        <label>Delivery Charge (₹)</label>
+        <input id="deliveryInput" type="number" placeholder="Enter delivery charge">
+
+        <label>Discount (₹)</label>
+        <input id="discountInput" type="number" placeholder="Enter discount">
+
+        <button onclick="saveAdminPricing()" class="save-btn">Save Settings</button>
+      </div>
+    </section>
+
+  </main>
+
+</div>
+
+<script src="/frontend/js/admin.js"></script>
+</body>
+</html>

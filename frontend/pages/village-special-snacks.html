@@ -1,0 +1,339 @@
+<!-- Product 1 Page Vegetables -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products | From2Home</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="/frontend/css/sweet.css" />
+  </head>
+  <body>
+    <nav>
+      <!-- DESKTOP HEADER -->
+      <div class="desktop-header">
+        <div class="logo">
+          <a href="userhome.html"
+            ><img src="/frontend/assests/logo/farm2home-logo.png" alt="" height="50"
+          /></a>
+        </div>
+        <div class="search-box">
+          <i class="fas fa-search"></i>
+          <input type="text" placeholder="Search products" />
+        </div>
+
+        <div class="icons">
+          <div class="icon user" id="userIcon">
+            <i class="far fa-user"></i>
+            <span>Login</span>
+            <div class="user-dropdown">
+              <a href="#"><i class="far fa-user"></i> My Profile</a>
+              <a href="#"><i class="fas fa-box"></i> My Orders</a>
+              <button onclick="logout()">
+                <i class="fas fa-sign-out-alt"></i> Logout
+              </button>
+            </div>
+          </div>
+          <div class="icon" onclick="location.href='wishlist.html'">
+            <i class="far fa-heart"></i>
+            <span class="count" id="wishlistCount">0</span>
+          </div>
+          <div class="icon" onclick="location.href='cart.html'">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="count" id="cartCount">0</span>
+          </div>
+
+          <div class="icon">
+            <i class="fa-regular fa-circle-question"></i>
+          </div>
+        </div>
+      </div>
+      <!-- MOBILE HEADER -->
+      <div class="mobile-header">
+        <div class="logo">
+          <a href="userhome.html"
+            ><img src="/frontend/assests/logo/farm2home-logo.png" alt="" height="50"
+          /></a>
+        </div>
+        <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+      </div>
+      <!-- MOBILE SEARCH (NEW) -->
+      <div class="mobile-search">
+        <i class="fas fa-search"></i>
+        <input type="text" id="productSearchBar" placeholder="Search products"  onkeyup="searchAdminProducts()" />
+      </div>
+
+      <!-- MOBILE MENU -->
+      <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-header">
+          <img src="/frontend/assests/logo/farm2home-logo.png" alt="" height="50" />
+          <i class="fas fa-times" id="closeMenu"></i>
+        </div>
+
+        <a href="userhome.html"><i class="fa-solid fa-house"></i> Home</a>
+
+        <a href="userProfile.html"><i class="fa-solid fa-user"></i> My Profile</a>
+        <a href="myorders.html"><i class="fas fa-box"></i> My Orders</a>
+        <a href="wishlist.html"><i class="fa-solid fa-heart"></i> Wishlist</a>
+        <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i> Cart</a>
+        <button onclick="logout()">
+          <i class="fa-solid fa-right-from-bracket"></i> Logout
+        </button>
+      </div>
+
+      <div class="overlay" id="overlay"></div>
+    </nav>
+    <div class="breadcrumb">
+      <a href="userhome.html">Home</a> › Village Special Snacks
+    </div>
+    <div class="banner">
+      <img src="/frontend/assests/banners/sweet_banner.jpeg" alt="banner" height="400px" width="100%" />
+      <div class="content">
+        <h3>Village Special Snacks</h3>
+      </div>
+    </div>
+
+    <!-- PRODUCTS GRID -->
+    <section class="products-container">
+      <!-- PRODUCT CARD -->
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/sweet_images/Putharekulu.jpg" />
+        <h3>Putharekulu</h3>
+
+        <p class="price" data-base="699">₹ 799 / Kg</p>
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+        <img src="/frontend/assests/sweet_images/madatha-kaja.webp" />
+        <h3>Madatha Kaja</h3>
+
+        <p class="price" data-base="220">₹ 220 / Kg</p>
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/sweet_images/niceLadoo.webp" />
+        <h3>Sweet Laddu</h3>
+
+        <p class="price" data-base="199">₹ 199 / Kg</p>
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+        <img src="/frontend/assests/sweet_images/maisoor_pak.jpeg" />
+        <h3>Maisoor Pak</h3>
+
+        <p class="price" data-base="299">₹ 299 / Kg</p>
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+
+        <img src="/frontend/assests/sweet_images/pakundalu.avif" />
+        <h3>pakundalu</h3>
+
+        <p class="price" data-base="249">₹ 249 / Kg</p>
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+        <img src="/frontend/assests/sweet_images/sunnundalu.webp" />
+        <h3>Sunnundalu</h3>
+
+        <p class="price" data-base="299">₹ 299 / Kg</p>
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/sweet_images/gulab-jamun.webp" />
+        <h3>Gulab Jamun</h3>
+
+        <p class="price" data-base="249">₹ 249 / Kg</p>
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/sweet_images/ariselu.jpg" />
+        <h3>Arisalu</h3>
+
+        <p class="price" data-base="390">₹ 399 / Kg</p>
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+        <img src="/frontend/assests/sweet_images/janthikalu.jpg" />
+        <h3>Janthikalu</h3>
+
+        <p class="price" data-base="299">₹ 299 / Kg</p>
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+        <img src="/frontend/assests/sweet_images/chegodilu.jpg" />
+        <h3>Chegodilu</h3>
+
+        <p class="price" data-base="199">₹ 199 / Kg</p>
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/sweet_images/gula_puvvu.webp" />
+        <h3>Rose flower</h3>
+
+        <p class="price" data-base="149">₹ 149 / Kg</p>
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+        <img src="/frontend/assests/sweet_images/SpecialKajjikayalu.webp" />
+        <h3>Kajjikayalu</h3>
+
+        <p class="price" data-base="349">₹ 349 / Kg</p>
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/sweet_images/Goru_Meetilu.jpg" />
+        <h3>Goru Meetilu</h3>
+
+        <p class="price" data-base="399">₹ 399 / Kg</p>
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+        <img src="/frontend/assests/sweet_images/Gavvalu.jpg" />
+        <h3>Gavvalu</h3>
+
+        <p class="price" data-base="99">₹ 99 / Kg</p>
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+        <img src="/frontend/assests/sweet_images/mixture.webp" />
+        <h3>Mixture</h3>
+
+        <p class="price" data-base="99">₹ 99 / Kg</p>
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/sweet_images/bellam-kommulu.webp" />
+        <h3>bellam Kommulu</h3>
+
+        <p class="price" data-base="99">₹ 99 / Kg</p>
+
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+    </section>
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-box">
+          <img src="/frontend/assests/logo/farm2home-logo.png" alt="" />
+          <p>Fresh groceries delivered directly to your home.</p>
+        </div>
+
+        <div class="footer-box">
+          <h3>Explore</h3>
+          <a href="home.html">Home</a>
+          <a href="categories.html">Categories</a>
+          <a href="products.html">Products</a>
+        </div>
+
+        <div class="footer-box">
+          <h3>Contact</h3>
+          <p>📧 support@from2home.com</p>
+          <p>📞 +91 98765 43210</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">© 2025 From2Home. All rights reserved.</div>
+    </footer>
+
+    <!-- JS -->
+     <script>
+      const PAGE_CATEGORY = "Village Special Snacks";
+    </script>
+    <script src="/frontend/js/header.js"></script>
+    <script src="/frontend/js/headerCount.js"></script>
+    <script src="/frontend/js/product.js"></script>
+    <script src="/frontend/js/search.js"></script>
+    <script src="/frontend/js/userhome.js"></script>
+  </body>
+</html>

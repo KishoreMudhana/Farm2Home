@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Farm2Home | Login</title>
+  <link rel="stylesheet" href="/frontend/css/login.css" />
+</head>
+<body>
+
+<div class="page">
+
+  <div class="top-left">
+    <a href="home.html"><button class="home">Home</button></a>
+  </div>
+
+  <!-- LEFT -->
+  <div class="left">
+    <div class="overlay">
+      <img src="/frontend/assests/logo/farm2home-logo.png" height="100">
+      <p>Fresh • Organic • Trusted</p>
+      <span>From local farms directly to your home</span>
+    </div>
+  </div>
+
+  <!-- RIGHT -->
+  <div class="right">
+    <div class="login-card">
+      <h2>Welcome Back</h2>
+      <p class="subtext">Login to continue shopping fresh</p>
+
+      <!-- 🔴 FORM -->
+      <form id="loginForm">
+
+        <div class="field">
+          <label>Email / Phone</label>
+          <input
+            type="text"
+            id="emailPhone"
+            placeholder="Email or Phone"
+            required
+          />
+        </div>
+
+        <div class="field">
+          <label>Password</label>
+          <input
+            type="password"
+            id="password"
+            placeholder="Enter password"
+            required
+          />
+        </div>
+
+        <label>Select Role <span>*</span></label>
+        <select id="loginRole" required>
+          <option value="">-- Select Role --</option>
+          <option value="customer">Customer</option>
+          <option value="seller">Seller</option>
+          <option value="admin">Admin</option>
+          <option value="officer">Officer</option>
+        </select>
+
+        <button type="submit">Login</button>
+      </form>
+
+      <div class="options">
+        <a href="#">Forgot password?</a>
+        <p>New to Farm2Home? <a href="registration.html">Create account</a></p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- 🔴 JS -->
+<script src="/frontend/js/login.js"></script>
+</body>
+</html>

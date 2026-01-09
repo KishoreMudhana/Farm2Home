@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Farm2Home – Officer Inspection Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: #177252;
+      color: white;
+      padding: 15px 30px;
+    }
+
+    header h2 {
+      margin: 0;
+    }
+
+    .container {
+      padding: 30px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+    }
+
+    th, td {
+      padding: 12px;
+      border: 1px solid #ddd;
+      vertical-align: top;
+      text-align: left;
+    }
+
+    th {
+      background: #f0f0f0;
+    }
+
+    textarea {
+      width: 100%;
+      min-height: 70px;
+      resize: vertical;
+    }
+
+    button {
+      margin-top: 8px;
+      padding: 6px 12px;
+      background: #177252;
+      color: white;
+      border: none;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+
+    button:hover {
+      background: #145c42;
+    }
+
+    .status {
+      font-weight: bold;
+    }
+
+    .empty {
+      text-align: center;
+      padding: 20px;
+      color: #777;
+    }
+
+    .logout {
+      float: right;
+      background: #b02a37;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h2>
+    🧑‍🔧 Officer Inspection Dashboard
+    <button class="logout" onclick="logout()">Logout</button>
+  </h2>
+</header>
+
+<div class="container">
+
+  <h3>Products Assigned for Inspection</h3>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Seller</th>
+        <th>Product</th>
+        <th>Stock</th>
+        <th>Pickup Address</th>
+        <th>Status</th>
+        <th>Inspection Report</th>
+      </tr>
+    </thead>
+
+    <tbody id="inspectionTable">
+      <tr>
+        <td colspan="6" class="empty">Loading inspection products…</td>
+      </tr>
+    </tbody>
+  </table>
+
+</div>
+
+<script src="/frontend/js/officer-dashboard.js"></script>
+
+<script>
+  function logout() {
+    localStorage.removeItem("user");
+    window.location.href = "login.html";
+  }
+</script>
+
+</body>
+</html>

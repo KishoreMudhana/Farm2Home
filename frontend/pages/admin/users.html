@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Users | Admin</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/frontend/css/admin.css">
+</head>
+<body>
+
+<div class="admin-container">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h2>Farm2Home</h2>
+    <a href="admin.html">📊 Dashboard</a>
+    <a href="orders.html">📦 Orders</a>
+    <a href="products.html">🛒 Products</a>
+    <a href="users.html" class="active">👥 Users</a>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <!-- HEADER -->
+    <div class="dashboard-header">
+      <h1>Users</h1>
+      <p>Manage customers and sellers registered on Farm2Home</p>
+    </div>
+
+    <!-- TOP BAR -->
+    <section style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; flex-wrap:wrap; gap:15px;">
+      
+      <input
+        type="text"
+        placeholder="Search by name / phone / email"
+        style="padding:10px;border-radius:8px;border:1px solid #ccc;min-width:240px;"
+      >
+
+      <select style="padding:10px;border-radius:8px;border:1px solid #ccc;">
+        <option value="">All Roles</option>
+        <option value="customer">Customer</option>
+        <option value="seller">Seller</option>
+      </select>
+
+    </section>
+
+    <!-- USERS TABLE -->
+    <table>
+      <thead>
+        <tr>
+          <th>User ID</th>
+          <th>Name</th>
+          <th>Email / Phone</th>
+          <th>Role</th>
+          <th>Joined On</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+
+      <tbody id="usersBody">
+        <!-- Users will come from database via JS -->
+      </tbody>
+    </table>
+
+    <!-- EMPTY STATE -->
+    <div id="noUsers" class="empty-orders" style="display:none;">
+      <h3>No users found</h3>
+      <p>No customers or sellers registered yet.</p>
+    </div>
+
+  </main>
+
+</div>
+
+<script src="/frontend/js/admin.js"></script>
+</body>
+</html>

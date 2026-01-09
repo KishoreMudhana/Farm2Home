@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Account | Farm2Home</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/frontend/css/userProfile.css">
+</head>
+<body>
+
+<div class="account-container">
+
+  <!-- ================= SIDEBAR ================= -->
+  <aside class="sidebar">
+    <h3>My Account</h3>
+    <ul>
+      <li class="active">👤 Profile</li>
+      <li onclick="scrollToSection('addressSection')">📍 Addresses</li>
+      <li onclick="logout()">🚪 Logout</li>
+    </ul>
+  </aside>
+
+  <!-- ================= CONTENT ================= -->
+  <main class="content">
+
+    <!-- PROFILE SECTION -->
+    <section class="card">
+      <h2>Profile Information</h2>
+
+      <div class="profile-row">
+        <div class="image-box">
+          <div id="letterAvatar" class="letter-avatar">U</div>
+        </div>
+
+        <div class="profile-fields">
+          <label>Name</label>
+          <input type="text" id="name">
+
+          <label>Email / Phone</label>
+          <input type="text" id="emailPhone" disabled>
+          <button type="button" class="primary-btn" onclick="saveProfile()">Save Profile</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ADDRESS SECTION -->
+    <section class="card" id="addressSection">
+      <h2>Manage Addresses</h2>
+
+      <div class="address-form">
+        <input type="text" id="addrFullName" placeholder="Full Name">
+        <input type="text" id="addrPhone" placeholder="Phone Number">
+        <textarea id="addrAddress" placeholder="Address"></textarea>
+
+        <div class="row">
+          <input type="text" id="addrCity" placeholder="City">
+          <input type="text" id="addrState" placeholder="State">
+          <input type="text" id="addrPincode" placeholder="Pincode">
+        </div>
+
+        <button class="primary-btn" onclick="addAddress()">Add Address</button>
+      </div>
+
+      <div id="addressList" class="address-list"></div>
+    </section>
+
+  </main>
+
+</div>
+
+<script src="/frontend/js/userProfile.js"></script>
+</body>
+</html>

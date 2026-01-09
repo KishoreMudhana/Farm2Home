@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkout | Farm2Home</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/frontend/css/checkout.css">
+</head>
+
+<body>
+
+<div class="header">
+  <a href="userhome.html">
+    <img src="/frontend/assests/logo/farm2home-logo.png" height="60">
+  </a>
+</div>
+
+<div class="checkout-container">
+
+  <!-- LEFT -->
+  <div class="checkout-left">
+
+    <!-- 🔥 ADDRESS SELECTION -->
+    <h2>Select Delivery Address</h2>
+    <div id="addressList"></div>
+
+    <hr>
+
+    <!-- 🔥 PAYMENT SECTION -->
+    <div class="payment-section">
+      <h3>Payment Mode</h3>
+
+      <label class="pay-option">
+        <input type="radio" name="payment" id="cod" checked>
+        <span>Cash on Delivery (COD)</span>
+      </label>
+
+      <label class="pay-option">
+        <input type="radio" name="payment" id="upi">
+        <span>UPI (Google Pay / PhonePe)</span>
+      </label>
+
+      <div class="upi-box">
+        <input type="text" id="upiId" placeholder="Enter your UPI ID">
+        <button onclick="verifyUPI()" class="verify-btn">Verify</button>
+        <p id="upiStatus"></p>
+        <button class="pay-btn" onclick="payAmount()">Pay</button>
+      </div>
+
+      <label class="pay-option">
+        <input type="radio" name="payment" id="card">
+        <span>Credit / Debit Card</span>
+      </label>
+
+      <div class="card-box">
+        <input type="text" id="cardNumber" placeholder="Card Number" maxlength="16">
+        <input type="month" id="validThru">
+        <input type="password" id="cvv" placeholder="CVV" maxlength="3">
+        <button class="pay-btn" onclick="payAmount()">Pay</button>
+      </div>
+
+    </div>
+
+    <button class="pay-btn" onclick="placeOrder()">Place Order</button>
+  </div>
+
+  <!-- RIGHT -->
+  <div class="checkout-right">
+    <h2>Order Summary</h2>
+
+    <div id="orderItems"></div>
+
+    <div class="price-details">
+      <div class="price-row">
+        <span>Product Amount</span>
+        <span id="productAmount">₹0</span>
+      </div>
+
+      <div class="price-row">
+        <span>Delivery Charges</span>
+        <span id="deliveryCharge">₹0</span>
+      </div>
+
+      <div class="price-row discount">
+        <span>Discount</span>
+        <span id="discount">- ₹0</span>
+      </div>
+
+      <hr>
+
+      <div class="price-row total">
+        <span>Total Payable</span>
+        <span id="grandTotal">₹0</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="/frontend/js/checkout.js"></script>
+</body>
+</html>

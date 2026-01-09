@@ -1,0 +1,238 @@
+/* =====================
+   GLOBAL
+===================== */
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #e4e7e8;
+  margin: 0;
+}
+
+/* =====================
+   HEADER
+===================== */
+.header {
+  background: rgb(23, 114, 82);
+  padding: 15px 40px;
+}
+
+.header img {
+  height: 60px;
+}
+
+/* =====================
+   LAYOUT
+===================== */
+.checkout-container {
+  max-width: 1100px;
+  margin: 30px auto;
+  display: flex;
+  gap: 30px;
+}
+
+/* =====================
+   LEFT SECTION
+===================== */
+.checkout-left {
+  flex: 1;
+  background: #fff;
+  padding: 24px;
+  border-radius: 14px;
+}
+
+.checkout-left h2 {
+  margin-bottom: 18px;
+}
+
+/* =====================
+   ADDRESS CARD
+===================== */
+.address-card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 14px;
+  margin-bottom: 14px;
+  transition: 0.2s;
+}
+
+.address-card:hover {
+  border-color: rgb(23, 114, 82);
+  background: #f6fbf9;
+}
+
+/* RADIO + INFO */
+.address-label {
+  display: flex;
+  gap: 14px;
+  cursor: pointer;
+}
+
+/* 👉 REAL RADIO (NO DUPLICATE) */
+.address-label input[type="radio"] {
+  margin-top: 6px;
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+/* REMOVE CUSTOM RADIO COMPLETELY */
+.custom-radio {
+  display: none;
+}
+
+.address-info {
+  line-height: 1.5;
+  flex: 1;
+}
+
+.edit-btn {
+  margin-top: 6px;
+  background: #e8f5f0;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+/* =====================
+   PAYMENT SECTION
+===================== */
+.payment-section {
+  margin-top: 25px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+}
+
+.payment-section h3 {
+  color: rgb(23, 114, 82);
+  margin-bottom: 15px;
+}
+
+/* PAYMENT OPTIONS */
+.pay-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.pay-option input[type="radio"] {
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+/* UPI / CARD BOX */
+.upi-box,
+.card-box {
+  margin-left: 28px;
+  margin-top: 10px;
+  display: none;
+}
+
+.upi-box input,
+.card-box input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* BUTTON */
+.pay-btn {
+  width: 100%;
+  padding: 14px;
+  background: rgb(23, 114, 82);
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.pay-btn:hover {
+  background: #125a40;
+}
+
+.verify-btn{
+  margin-top: 6px;
+  background: #e8f5f0;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 13px;
+}
+/* =====================
+   RIGHT SECTION
+===================== */
+.checkout-right {
+  flex: 1;
+  background: #fff;
+  padding: 24px;
+  border-radius: 14px;
+}
+
+.checkout-right h2 {
+  margin-bottom: 18px;
+}
+
+/* ORDER ITEM */
+.order-item {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 14px;
+  align-items: center;
+}
+
+.order-item img {
+  width: 60px;
+  height: 60px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* PRICE DETAILS */
+.price-details {
+  margin-top: 20px;
+  font-size: 15px;
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.price-row.discount {
+  color: green;
+}
+
+.price-row.total {
+  font-size: 18px;
+  font-weight: bold;
+  color: #1b5e20;
+}
+
+.price-details hr {
+  margin: 12px 0;
+  border: none;
+  border-top: 1px solid #ddd;
+}
+
+/* =====================
+   MOBILE
+===================== */
+@media (max-width: 768px) {
+  .checkout-container {
+    flex-direction: column;
+  }
+}

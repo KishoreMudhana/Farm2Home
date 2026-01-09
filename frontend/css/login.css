@@ -1,0 +1,187 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+}
+
+/* Page Layout */
+.page {
+  display: flex;
+  height: 100vh;
+}
+.top-left {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 10;
+  padding: 20px;
+}
+.top-left .home {
+  padding: 10px 15px;
+  background-color: #2e7d32;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.top-left .home:hover {
+  background-color: #1b5e20;
+}
+/* Left Section */
+.left {
+  flex: 1;
+  background: url("/frontend/assests/logo/loginimage.jpeg") center/cover no-repeat;
+  position: relative;
+}
+
+.left .overlay {
+  position: absolute;
+  inset: 0;
+  color: #fff;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  bottom: 70%;
+}
+
+.left img {
+  margin-bottom: 10px;
+}
+
+.left p {
+  font-weight: bold;
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.left span {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* Right Section */
+.right {
+  flex: 1;
+  background: #f9fbe7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 380px;
+  background: #fff;
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.login-card h2 {
+  color: #2e7d32;
+  margin-bottom: 5px;
+}
+
+.subtext {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+/* Form */
+.field {
+  margin-bottom: 18px;
+}
+
+.field label {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 6px;
+  color: #444;
+}
+
+.field input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.field input:focus {
+  border-color: #2e7d32;
+}
+select {
+  width: 100%;
+  padding: 9px 10px;
+  margin-top: 6px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  font-size: 13px;
+  background: #fff;
+}
+
+select:focus {
+  outline: none;
+  border-color: #2f6b3f;
+}
+
+/* Button */
+button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background: #2e7d32;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1b5e20;
+}
+
+/* Options */
+.options {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.options a {
+  color: #2e7d32;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.options p {
+  margin-top: 10px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .page {
+    flex-direction: column;
+  }
+
+  .left {
+    height: 40vh;
+    background: none;
+    display: none;
+  }
+
+  .left .overlay {
+    padding: 30px;
+    text-align: center;
+  }
+}

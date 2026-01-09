@@ -1,0 +1,374 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(224, 230, 232);
+}
+.nav-bar{
+    background-color: rgb(23, 114, 82);
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    height: 60px;
+    border-radius: 10px;
+    z-index: 100;
+}
+.nav-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+.menu-toggle{
+  display: none;
+}
+.logo{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-left: 30px;
+}
+.serach-bar {
+    background-color: #eee;
+    width: 380px;
+    height: 35px;
+    padding: 0 15px;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    margin-right: 30px;
+}
+
+#search-input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    background: transparent;
+}
+
+.search-icon {
+    color: gray;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.suggestions {
+  position: absolute;
+  top: 35px;
+  left: 0;
+  width: 100%;
+  background: #fff;
+  border: 1px solid #ccc;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  display: none;
+  z-index: 1000;
+  border-radius: 10px;
+}
+
+.suggestions div {
+  padding: 10px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.suggestions div:hover {
+  background-color: #f0f0f0;
+}
+.suggestions div.active {
+  background-color: #e6f2ff;
+}
+.right_side{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    font-size: 18px;
+    height: 60px;
+    margin-right: 30px;
+}
+.link{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    margin-right: 5px;
+}
+.link li a{
+    text-decoration: none;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.link li a:hover {
+    color: #ffd700; /* gold hover */
+}
+.profile {
+    position: relative;
+    cursor: pointer;
+}
+.profile:hover .dropdown,.profile .dropdown:hover {
+    display: block;
+}
+.profile-trigger {
+    cursor: pointer;
+}
+.profile i {
+    font-size: 20px;
+    color: white;
+}
+
+.dropdown {
+    position: absolute;
+    top: 40px;
+    right: 0;
+    background: white;
+    list-style: none;
+    padding: 8px 0;
+    border-radius: 6px;
+    width: 160px;
+    display: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    z-index: 999;
+}
+
+.dropdown li a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 15px;
+    color: #333;
+    text-decoration: none;
+    font-size: 14px;
+}
+.dropdown li a:hover {
+    background: #f2f2f2;
+}
+.dropdown li i {
+    width: 18px;
+    text-align: center;
+    color: #177252; /* theme green */
+}
+.dropdown .logout i {
+    color: #d9534f;
+}
+.dropdown li a:hover {
+    background: #f2f2f2;
+}
+
+/* logout highlight */
+.dropdown .logout i {
+    color: #d9534f;
+}
+.dropdown .logout a:hover {
+    background: #f8d7da;
+    color: #721c24;
+}
+/* PRODUCTS PAGE */
+
+.products-hero {
+  margin-top: 90px;
+  background: linear-gradient(135deg, #0f5132, #198754);
+  color: #ffffff;
+  text-align: center;
+  padding: 20px 10px;
+  border-radius: 15px;
+  font-family: Arial, sans-serif;
+}
+
+.products-container {
+  padding: 40px 20px;
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 30px;
+}
+
+.product-card {
+  background: white;
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.price {
+  font-weight: bold;
+  color: green;
+  margin: 8px 0;
+}
+
+.kg-select {
+  width: 100%;
+  padding: 6px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.btn-group {
+  display: flex;
+  gap: 10px;
+}
+
+.cart-btn {
+  flex: 1;
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 8px;
+  border-radius: 5px;
+}
+
+.buy-btn {
+  flex: 1;
+  background: #ff9800;
+  color: white;
+  border: none;
+  padding: 8px;
+  border-radius: 5px;
+}
+
+
+.footer {
+  background: linear-gradient(135deg, #0f5132, #198754);
+  color: #ffffff;
+  margin-top: 60px;
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+  padding: 50px 60px 30px;
+}
+
+.footer-box img {
+  width: 150px;
+  margin-bottom: 12px;
+}
+
+.footer-box h3 {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.footer-box p,
+.footer-box a {
+  font-size: 14px;
+  color: #e6f4ea;
+  text-decoration: none;
+  line-height: 1.7;
+  display: block;
+}
+
+.footer-box a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 12px;
+  background-color: rgba(0, 0, 0, 0.15);
+  font-size: 14px;
+}
+@media (max-width: 768px) {
+  .nav-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    height: auto;         /* 🔥 CRITICAL FIX */
+    padding: 10px;
+    border-radius: 0;        /* ✅ no rounded corners */
+  }
+  .nav-top {
+    width: 100%;
+  }
+  .logo {
+    margin-left: 0;
+    flex: 1;
+  }
+  .serach-bar {
+    width: 100%;
+    margin-top: 8px;           /* ✅ moves search to 2nd row */
+  }
+  .menu-toggle {
+    display: block;
+  }
+  .profile:hover .dropdown {
+        display: none;
+  }
+  .right_side {
+    display: none;
+    width: 100%;
+  }
+
+  .right_side.active {
+    display: block;
+  }
+  .link {
+    flex-direction: column;
+    gap: 15px;
+    background: rgb(23,114,82);
+    width: 100%;
+    padding: 15px 0;
+    text-align: center;
+  }
+}
+@media (max-width: 480px) {
+  .nav-bar {
+    padding: 0 10px;
+    justify-content: space-between;
+  }
+
+  .logo img {
+    height: 38px;
+  }
+
+  .serach-bar {
+    height: 30px;
+    padding: 0 10px;
+  }
+
+  #search-input {
+    font-size: 14px;
+  }
+  .menu-toggle i {
+    font-size: 22px;
+  }
+}
+/* ===============================
+   LOCK HAMBURGER ICON COLOR
+=============================== */
+
+.menu-toggle i {
+  color: white;
+}
+
+/* Prevent color change on tap / hover */
+.menu-toggle i:hover,
+.menu-toggle i:active,
+.menu-toggle i:focus {
+  color: white;
+}
+
+/* Remove mobile tap highlight */
+.menu-toggle {
+  -webkit-tap-highlight-color: transparent;
+}

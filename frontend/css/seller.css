@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #eef2f1;
+}
+
+/* Header */
+.header {
+    background: #177252;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header h2 {
+    font-size: 24px;
+    gap: 0;
+}
+.header img {
+    display: inline-block;
+    justify-content: center;
+    margin-right: 15px;
+}
+.logout {
+    background: #ff4d4d;
+    border: none;
+    padding: 8px 15px;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Layout */
+.container {
+    display: flex;
+    margin-top: 10px;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 220px;
+    background: #177252;
+    min-height: 100vh;
+    padding-top: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    padding: 15px 20px;
+    color: white;
+    cursor: pointer;
+}
+
+.sidebar ul li:hover,
+.sidebar ul li.active {
+    background: #198754;
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    padding: 25px;
+}
+
+/* Dashboard Cards */
+.dashboard {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #177252;
+}
+
+/* Add Product */
+.add-product {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.add-product h2 {
+    margin-bottom: 15px;
+    color: #177252;
+}
+
+.add-product form {
+    display: grid;
+    gap: 10px;
+}
+
+.add-product input,
+.add-product select {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.add-product button {
+    margin-top: 10px;
+    padding: 10px;
+    background: #177252;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Products */
+.products {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.products h2 {
+    margin-bottom: 15px;
+    color: #177252;
+}
+
+.empty {
+    text-align: center;
+    padding: 30px;
+    color: gray;
+    font-size: 18px;
+}

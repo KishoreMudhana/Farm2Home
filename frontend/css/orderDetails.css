@@ -1,0 +1,138 @@
+/* ===============================
+   BASE
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #f4f6f8;
+  padding: 30px;
+  color: #333;
+}
+
+/* ===============================
+   PAGE TITLE
+================================ */
+h2 {
+  text-align: center;
+  color: #1b5e20;
+  margin-bottom: 25px;
+}
+
+/* ===============================
+   MAIN CARD
+================================ */
+#orderDetails {
+  max-width: 800px;
+  margin: auto;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* ===============================
+   ORDER INFO
+================================ */
+#orderDetails p {
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+#orderDetails p b {
+  color: #1b5e20;
+}
+
+/* ===============================
+   STATUS BADGE
+================================ */
+#orderDetails p:nth-child(2) {
+  font-weight: bold;
+}
+
+.status {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.status.Pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.status.Delivered {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.status.Cancelled {
+  background: #ffebee;
+  color: #c62828;
+}
+
+/* ===============================
+   ITEMS SECTION
+================================ */
+#orderDetails h3 {
+  margin: 20px 0 15px;
+  color: #1b5e20;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 8px;
+}
+
+/* ===============================
+   PRODUCT ITEM CARD
+================================ */
+#orderDetails > div > div {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 12px;
+  margin-bottom: 12px;
+  background: #f9f9f9;
+  border-radius: 12px;
+}
+
+#orderDetails img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+/* ===============================
+   PRICE HIGHLIGHT
+================================ */
+#orderDetails b {
+  font-size: 15px;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 600px) {
+  body {
+    padding: 15px;
+  }
+
+  #orderDetails {
+    padding: 18px;
+  }
+
+  #orderDetails > div > div {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  #orderDetails img {
+    width: 100%;
+    height: auto;
+  }
+}

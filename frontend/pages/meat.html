@@ -1,0 +1,411 @@
+<!-- Product 1 Page Vegetables -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products | From2Home</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/frontend/css/meat.css" />
+  </head>
+  <body>
+    <nav>
+      <!-- DESKTOP HEADER -->
+      <div class="desktop-header">
+        <div class="logo">
+          <a href="userhome.html"
+            ><img src="/frontend/assests/logo/farm2home-logo.png" alt="" height="50"
+          /></a>
+        </div>
+        <div class="search-box">
+          <i class="fas fa-search"></i>
+          <input type="text" id="productSearchBar" placeholder="Search products"  onkeyup="searchAdminProducts()" />
+        </div>
+
+        <div class="icons">
+          <div class="icon user" id="userIcon">
+            <i class="far fa-user"></i>
+            <span>Login</span>
+            <div class="user-dropdown">
+              <a href="#"><i class="far fa-user"></i> My Profile</a>
+              <a href="#"><i class="fas fa-box"></i> My Orders</a>
+              <button onclick="logout()">
+                <i class="fas fa-sign-out-alt"></i> Logout
+              </button>
+            </div>
+          </div>
+          <div class="icon" onclick="location.href='wishlist.html'">
+            <i class="far fa-heart"></i>
+            <span class="count" id="wishlistCount">0</span>
+          </div>
+          <div class="icon" onclick="location.href='cart.html'">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="count" id="cartCount">0</span>
+          </div>
+
+          <div class="icon">
+            <i class="fa-regular fa-circle-question"></i>
+          </div>
+        </div>
+      </div>
+      <!-- MOBILE HEADER -->
+      <div class="mobile-header">
+        <div class="logo">
+          <a href="userhome.html"
+            ><img src="/frontend/assests/logo/farm2home-logo.png" alt="" height="50"
+          /></a>
+        </div>
+        <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+      </div>
+      <!-- MOBILE SEARCH (NEW) -->
+      <div class="mobile-search">
+        <i class="fas fa-search"></i>
+        <input type="text" placeholder="Search products" />
+      </div>
+
+      <!-- MOBILE MENU -->
+      <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-header">
+          <img src="/frontend/assests/logo/farm2home-logo.png" alt="" height="50" />
+          <i class="fas fa-times" id="closeMenu"></i>
+        </div>
+
+        <a href="userhome.html"><i class="fa-solid fa-house"></i> Home</a>
+
+        <a href="userProfile.html"><i class="fa-solid fa-user"></i> My Profile</a>
+        <a href="myorders.html"><i class="fas fa-box"></i> My Orders</a>
+        <a href="wishlist.html"><i class="fa-solid fa-heart"></i> Wishlist</a>
+        <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i> Cart</a>
+        <button onclick="logout()">
+          <i class="fa-solid fa-right-from-bracket"></i> Logout
+        </button>
+      </div>
+
+      <div class="overlay" id="overlay"></div>
+    </nav>
+<div class="breadcrumb">
+      <a href="userhome.html">Home</a> › Raw Animal Food
+    </div>
+    <div class="banner">
+      <img src="/frontend/assests/meat_file/seafood-banner.jpg" alt="banner" height="400px" width="100%">
+      <div class="content">
+        <h3>Fresh Raw Animal Food</h3>
+      </div>
+    </div>
+
+    <!-- PRODUCTS GRID -->
+    <section class="products-container">
+      <!-- PRODUCT CARD -->
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/meat_file/goat_meat.jpg" />
+        <h3>Goat Meat</h3>
+
+        <p class="price" data-base="750">₹ 750 / Kg</p>
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/meat_file/chicken.jpg" />
+        <h3>Chicken Legs</h3>
+
+        <p class="price" data-base="220">₹ 220 / Kg</p>
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/meat_file/Raw_chicken.webp" />
+        <h3>Broiler Chicken</h3>
+
+        <p class="price" data-base="200">₹ 200 / Kg</p>
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/meat_file/fish.jpg" />
+        <h3>Seelavathi</h3>
+
+        <p class="price" data-base="280">₹ 280 / Kg</p>
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/meat_file/Catla-Main.jpg" />
+        <h3>Catla</h3>
+
+        <p class="price" data-base="300">₹ 300 / Kg</p>
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/meat_file/sora.webp" />
+        <h3>Sora</h3>
+
+        <p class="price" data-base="250">₹ 250 / Kg</p>
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/meat_file/apollo.webp" />
+        <h3>Apollo</h3>
+
+        <p class="price" data-base="120">₹ 120 / Kg</p>
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/meat_file/tigerprawnsF.webp" />
+        <h3>Tiger Prawns</h3>
+
+        <p class="price" data-base="400">₹ 400 / Kg</p>
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/meat_file/prawns.webp" />
+        <h3>Fresh Prawns</h3>
+
+        <p class="price" data-base="350">₹ 350 / Kg</p>
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/meat_file/mud-crab-500x500.webp" />
+        <h3>Mud Crab</h3>
+
+        <p class="price" data-base="900">₹ 900 / Kg</p>
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/meat_file/soft-shell-crabs.png" />
+        <h3>Soft Shell Crabs</h3>
+
+        <p class="price" data-base="600">₹ 600 / Kg</p>
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/meat_file/pulasa-fish.webp" />
+        <h3>Pulasa</h3>
+
+        <p class="price" data-base="10000">₹ 10000 / Kg</p>
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/meat_file/black-pomfret-fish.jpg" />
+        <h3>Sanduva</h3>
+
+        <p class="price" data-base="500">₹ 500 / Kg</p>
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/meat_file/grey-mullet-600x600.jpg" />
+        <h3>Koinga</h3>
+
+        <p class="price" data-base="100">₹ 100 / Kg</p>
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/meat_file/red_sanduva.webp" />
+        <h3>Red Sanduva</h3>
+
+        <p class="price" data-base="250">₹ 250 / Kg</p>
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/meat_file/white_sanduva.webp" />
+        <h3>White Sanduva</h3>
+
+        <p class="price" data-base="500">₹ 500 / Kg</p>
+
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/meat_file/ramalu.jpg" />
+        <h3>Ramalu</h3>
+
+        <p class="price" data-base="550">₹ 550 / Kg</p>
+
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/meat_file/fish_pieces.jpg" />
+        <h3>Fish Pieces</h3>
+
+        <p class="price" data-base="200">₹ 200 / Kg</p>
+
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/meat_file/dry_fish.jpg" />
+        <h3>Dry Fish</h3>
+
+        <p class="price" data-base="300">₹ 300 / Kg</p>
+
+       <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/meat_file/dry_prawns.webp" />
+        <h3>Dry Prawns</h3>
+
+        <p class="price" data-base="300">₹ 300 / Kg</p>
+
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-box">
+                     <img src="/frontend/assests/logo/farm2home-logo.png" alt="">
+                      <p>
+                        Fresh groceries sourced directly from farmers and trusted sellers,
+                        delivered fast to your doorstep.
+                     </p>
+                 </div>
+                 <div class="footer-box">
+                    <h3>Explore</h3>
+                    <a href="/userhome.html">Home</a>
+                    <a href="/aboutus.html">About Us</a>
+                    <a href="#">Products</a>
+                    <a href="#">Become a Seller</a>
+                </div>
+                <div class="footer-box">
+                    <h3>Categories</h3>
+                    <a href="#">Vegetables</a>
+                    <a href="#">Fruits</a>
+                    <a href="#">Meat & Seafood</a>
+                    <a href="#">Masalas</a>
+                </div>
+                <div class="footer-box">
+                    <h3>Contact</h3>
+                    <p>📧 support@from2home.com</p>
+                    <p>📞 +91 98765 43210</p>
+                    <p>📍 India</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                © 2025 From2Home. All rights reserved.
+            </div>
+        </footer>
+    <!-- JS -->
+     <script>
+       const PAGE_CATEGORY = "Meat";
+     </script>
+    <script src="/frontend/js/header.js"></script>
+    <script src="/frontend/js/headerCount.js"></script>
+    <script src="/frontend/js/product.js"></script>
+    <script src="/frontend/js/search.js"></script>
+    <script src="/frontend/js/userhome.js"></script>
+  </body>
+</html>

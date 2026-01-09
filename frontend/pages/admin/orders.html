@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Orders | Admin</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/frontend/css/admin.css">
+</head>
+<body>
+
+<div class="admin-container">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h2>Farm2Home</h2>
+    <a href="admin.html">📊 Dashboard</a>
+    <a href="orders.html" class="active">📦 Orders</a>
+    <a href="products.html">🛒 Products</a>
+    <a href="users.html">👥 Users</a>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <!-- HEADER -->
+    <div class="dashboard-header">
+      <h1>Orders</h1>
+      <p>Manage and track all customer orders</p>
+    </div>
+
+    <!-- FILTER BAR (UI ONLY) -->
+    <section class="filter-bar" style="margin-bottom:20px; display:flex; gap:15px; flex-wrap:wrap;">
+      
+      <input 
+        type="text" 
+        placeholder="Search by Order ID / User"
+        style="padding:10px;border-radius:8px;border:1px solid #ccc;min-width:220px;"
+      >
+
+      <select style="padding:10px;border-radius:8px;border:1px solid #ccc;">
+        <option>Status: All</option>
+        <option>Pending</option>
+        <option>Delivered</option>
+        <option>Cancelled</option>
+      </select>
+
+      <select style="padding:10px;border-radius:8px;border:1px solid #ccc;">
+        <option>Payment: All</option>
+        <option>COD</option>
+        <option>UPI</option>
+        <option>Card</option>
+      </select>
+
+    </section>
+
+    <!-- ORDERS TABLE -->
+    <table>
+      <thead>
+        <tr>
+          <th>Order ID</th>
+          <th>User</th>
+          <th>Total</th>
+          <th>Payment</th>
+          <th>Status</th>
+          <th>Ordered On</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+
+      <tbody id="ordersBody">
+        <!-- Orders will come ONLY from database using JS -->
+      </tbody>
+    </table>
+
+    <!-- EMPTY STATE -->
+    <div class="empty-orders" id="noOrders" style="display:none;">
+      <h3>No orders found</h3>
+      <p>Orders placed by customers will appear here.</p>
+    </div>
+
+  </main>
+
+</div>
+
+<script src="/frontend/js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,327 @@
+<!-- Product 1 Page Vegetables -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products | From2Home</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/frontend/css/milk.css" />
+  </head>
+  <body>
+    <nav>
+      <!-- DESKTOP HEADER -->
+      <div class="desktop-header">
+        <div class="logo">
+          <a href="userhome.html"
+            ><img src="/frontend/assests/logo/farm2home-logo.png" alt="" height="50"
+          /></a>
+        </div>
+        <div class="search-box">
+          <i class="fas fa-search"></i>
+          <input type="text" placeholder="Search products"  onkeyup="searchAdminProducts()" />
+        </div>
+
+        <div class="icons">
+          <div class="icon user" id="userIcon">
+            <i class="far fa-user"></i>
+            <span>Login</span>
+            <div class="user-dropdown">
+              <a href="#"><i class="far fa-user"></i> My Profile</a>
+              <a href="#"><i class="fas fa-box"></i> My Orders</a>
+              <button onclick="logout()">
+                <i class="fas fa-sign-out-alt"></i> Logout
+              </button>
+            </div>
+          </div>
+          <div class="icon" onclick="location.href='wishlist.html'">
+            <i class="far fa-heart"></i>
+            <span class="count" id="wishlistCount">0</span>
+          </div>
+          <div class="icon" onclick="location.href='cart.html'">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="count" id="cartCount">0</span>
+          </div>
+
+          <div class="icon">
+            <i class="fa-regular fa-circle-question"></i>
+          </div>
+        </div>
+      </div>
+      <!-- MOBILE HEADER -->
+      <div class="mobile-header">
+        <div class="logo">
+          <a href="userhome.html"
+            ><img src="/frontend/assests/logo/farm2home-logo.png" alt="" height="50"
+          /></a>
+        </div>
+        <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+      </div>
+      <!-- MOBILE SEARCH (NEW) -->
+      <div class="mobile-search">
+        <i class="fas fa-search"></i>
+        <input type="text" placeholder="Search products" />
+      </div>
+
+      <!-- MOBILE MENU -->
+      <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-header">
+          <img src="/frontend/assests/logo/farm2home-logo.png" alt="" height="50" />
+          <i class="fas fa-times" id="closeMenu"></i>
+        </div>
+
+        <a href="userhome.html"><i class="fa-solid fa-house"></i> Home</a>
+
+        <a href="userProfile.html"><i class="fa-solid fa-user"></i> My Profile</a>
+        <a href="myorders.html"><i class="fas fa-box"></i> My Orders</a>
+        <a href="wishlist.html"><i class="fa-solid fa-heart"></i> Wishlist</a>
+        <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i> Cart</a>
+        <button onclick="logout()">
+          <i class="fa-solid fa-right-from-bracket"></i> Logout
+        </button>
+      </div>
+
+      <div class="overlay" id="overlay"></div>
+    </nav>
+<div class="breadcrumb">
+      <a href="userhome.html">Home</a> › Village milk products
+    </div>
+    <div class="banner">
+      <img src="/frontend/assests/milk_images/banner_milk.jpeg" alt="banner" height="400px" width="100%">
+      <div class="content">
+        <h3> Milk Products </h3>
+      </div>
+    </div>
+
+    <!-- PRODUCTS GRID -->
+    <section class="products-container">
+      <!-- PRODUCT CARD -->
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/milk_images/milkb.jpeg" />
+        <h3> Buffalo Milk </h3>
+
+        <p class="price" data-base="80">₹ 80 / liter</p>
+
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/milk_images/milkc.avif" />
+        <h3> Cow Milk </h3>
+
+        <p class="price" data-base="50">₹ 50 / liter</p>
+
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+        <img src="/frontend/assests/milk_images/ccurd.jpg" />
+        <h3> Cow Curd </h3>
+
+        <p class="price" data-base="40">₹ 40 / liter</p>
+
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/milk_images/bcurd.jpg" />
+        <h3> Buffalo Curd </h3>
+
+        <p class="price" data-base="30">₹ 30 / liter</p>
+
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/milk_images/buttermilk.jpg" />
+        <h3> Buttermilk </h3>
+
+        <p class="price" data-base="20">₹ 20 /packet</p>
+
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div><div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/milk_images/butter.jpg" />
+        <h3> Butter </h3>
+
+        <p class="price" data-base="250">₹ 250 / Kg</p>
+
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+        <img src="/frontend/assests/milk_images/gheec.jpg" />
+        <h3> Cow Ghee </h3>
+
+        <p class="price" data-base="1200">₹ 1200 / Kg</p>
+
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/milk_images/gheeb.webp" />
+        <h3> Buffalo Ghee </h3>
+
+        <p class="price" data-base="900">₹ 900 / Kg</p>
+
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/milk_images/panner.jpg" />
+        <h3>  Fresh Panner </h3>
+
+        <p class="price" data-base="400">₹ 400 / Kg</p>
+
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/milk_images/cheese.jpg" />
+        <h3> Fresh Cheese </h3>
+
+        <p class="price" data-base="90">₹ 90 / Kg</p>
+
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+        <img src="/frontend/assests/milk_images/condensed.jpg" />
+        <h3> Condensed milk </h3>
+
+        <p class="price" data-base="80">₹ 80 / liter</p>
+
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/milk_images/skimmed.jpg" />
+        <h3> Skimmed Milk </h3>
+
+        <p class="price" data-base="90">₹ 90 / liter</p>
+
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+      
+        <img src="/frontend/assests/milk_images/tonned.jpg" />
+        <h3> Toned Milk </h3>
+
+        <p class="price" data-base="50">₹ 50 / liter</p>
+
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <span class="wishlist" onclick="toggleWishlist(this)">❤</span>
+        <img src="/frontend/assests/milk_images/cream.jpg" />
+        <h3> Cream Milk </h3>
+
+        <p class="price" data-base="120">₹ 120 / liter</p>
+
+        <p class="delivery">⏱ Delivered Today</p>
+        <div class="btn-row">
+          <button class="add-cart">Add to Cart</button>
+          <button class="buy-now">BUY NOW</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-box">
+          <img src="/images/farm2home-logo.png" alt="" />
+          <p>Fresh groceries delivered directly to your home.</p>
+        </div>
+
+        <div class="footer-box">
+          <h3>Explore</h3>
+          <a href="home.html">Home</a>
+          <a href="categories.html">Categories</a>
+          <a href="products.html">Products</a>
+        </div>
+
+        <div class="footer-box">
+          <h3>Contact</h3>
+          <p>📧 support@from2home.com</p>
+          <p>📞 +91 98765 43210</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">© 2025 From2Home. All rights reserved.</div>
+    </footer>
+
+    <!-- JS -->
+     <script>
+       const PAGE_CATEGORY = "Milk & Dairy";
+     </script>
+     <script src="/frontend/js/header.js"></script>
+    <script src="/frontend/js/headerCount.js"></script>
+    <script src="/frontend/js/product.js"></script>
+    <script src="/frontend/js/search.js"></script>
+    <script src="/frontend/js/userhome.js"></script>
+  </body>
+</html>

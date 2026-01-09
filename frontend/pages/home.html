@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form2Home</title>
+    <link rel="stylesheet" href="/frontend/css/home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+    <nav>
+        <!-- DESKTOP HEADER -->
+<div class="desktop-header">
+  <div class="logo">
+    <a href="userhome.html"><img src="/frontend/assests/logo/farm2home-logo.png" alt=""height="50"></a>
+  </div>
+
+  <div class="search-box">
+    <i class="fas fa-search"></i>
+    <input type="text" placeholder="Search products">
+  </div>
+
+  <div class="icons">
+    <div class="icon">
+      <a href="home.html"><span>Home</span></a>
+    </div>
+    <div class="icon">
+      <a href="aboutus.html"><span>About Us</span></a>
+    </div>
+    <div class="icon user" id="userIcon">
+      <a href="login.html"><span>Login</span></a>
+      <div class="user-dropdown">
+        <a href="#"><i class="far fa-user"></i> My Profile</a>
+        <a href="#"><i class="fas fa-box"></i> My Orders</a>
+        <button onclick="logout()"><i class="fas fa-sign-out-alt"></i> Logout</button>
+      </div>
+    </div>
+    <div class="icon">
+      <a href="registration.html"><span>Register</span></a>
+    </div>
+  </div>
+</div>
+
+<!-- MOBILE HEADER -->
+<div class="mobile-header">
+  <div class="logo">
+    <img src="/frontend/assests/logo/farm2home-logo.png" alt="" height="50">
+  </div>
+  <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+</div>
+<!-- MOBILE SEARCH (NEW) -->
+<div class="mobile-search">
+  <i class="fas fa-search"></i>
+  <input type="text" placeholder="Search products">
+</div>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-header">
+    <img src="/frontend/assests/logo/farm2home-logo.png" alt="" height="50">
+    <i class="fas fa-times" id="closeMenu"></i>
+  </div>
+
+  <a href="#"><i class="fa-solid fa-house"></i> Home</a>
+
+  <a href="login.html"><i class="fa-solid fa-user"></i> My Profile</a>
+  <a href="login.html"><i class="fas fa-box"></i>  My Orders</a>
+  <a href="login.html"><i class="fa-solid fa-heart"></i> Wishlist</a>
+  <a href="login.html"><i class="fa-solid fa-cart-shopping"></i> Cart</a>
+  <button onclick="logout()"><i class="fa-solid fa-right-from-bracket"></i> Logout</button>
+</div>
+
+<div class="overlay" id="overlay"></div>
+
+</nav>
+    <!-- HEADER -->
+    <header>
+        <div class="banner">
+            <img src="/frontend/assests/banners/banner1.png" alt="" width="100%" height="10%">
+        </div>
+        <div class="category-header">
+            <h2>Shop by Category</h2>
+            <a href="categories.html" class="view-all-btn">View all</a>
+        </div>
+        <div class="categories">
+                <div class="category-card">
+                    <img src="/frontend/assests/vegetables.jpeg" alt=""  id="image">
+                    <h5>Vegetables</h5>
+                </div>
+            <div class="category-card">
+                <img src="/frontend/assests/fruits.png" alt="" id="image">
+                <h5>Fruits</h5>
+            </div>
+            <div class="category-card">
+                <img src="/frontend/assests/Milk&Diary.png" alt="" id="image">
+                <h5>Milk & Dairy</h5>
+            </div>
+            <div class="category-card">
+                <img src="/frontend/assests/chicken-and-meat.png" alt="" id="image">
+                <h5>Chicken & Meat</h5>
+            </div>
+            <div class="category-card">
+                <img src="/frontend/assests/village-special-snack.jpeg" alt="" id="image">
+                <h5>Village Special Snacks</h5>
+            </div>
+        </div>
+    </header>
+    <!-- OFFERS SECTION -->
+    <section class="offers">
+        <div class="adds">
+            <div class="add1">
+                <img src="/frontend/assests/adds/add1.png" alt="">
+                <div class="content1">
+                    <h6>Featured</h6>
+                    <h2>Fresh Fruits</h2>
+                    <p>Up to 50% off</p>
+                    <button class="btn1" id="btn1">Shop Now</button>
+                </div>
+            </div>
+            <div class="add2">
+                <img src="/frontend/assests/adds/add2.jpeg" alt="">
+                <div class="content2">
+                    <h6>Featured</h6>
+                    <h2>Village Special</h2>
+                    <p>Up to 50% off</p>
+                    <button class="btn2" id="btn2">Shop Now</button>
+                </div>
+            </div>
+            <div class="add3">
+                <img src="/frontend/assests/adds/add3.png" alt="">
+                <div class="content3">
+                    <h6>Featured</h6>
+                    <h2>Fresh Lemons</h2>
+                    <p>Up to 50% off</p>
+                    <button class="btn3" id="btn3">Shop Now</button>
+                </div>
+            </div>
+        </div>
+        <!-- BEST SELLER SECTION -->
+        </section>
+        <div class="best-seller-container">
+            <div class="item">
+                <img src="/frontend/assests/cauliflower.png" alt="" id="item-image">
+                <div class="contentadds">
+                    <h5>Vegetables</h5>
+                    <h2>Fresh Vegetables</h2>
+                    <a href="vegetable.html"><button>View all</button></a>
+                </div>
+            </div>
+            <div class="items-list">
+             <div class="items">
+                <img src="/frontend/assests/Tomoates.jpg" alt="" id="item-image">
+                    <h4>Fresh Tomatos - local</h4>
+                    <span class="price">&#8377; 60</span>
+                    <button>Buy Now</button>
+             </div>
+             <div class="items">
+                <img src="/frontend/assests/chilli.jpg" alt="" id="item-image">
+                    <h4>Fresh chilli - local</h4>
+                    <span class="price">&#8377; 30</span>
+                    <button>Buy Now</button>
+             </div>
+             <div class="items">
+               <img src="/frontend/assests/potato.jpg" alt="" id="item-image">
+                    <h4>Fresh potato - local</h4>
+                    <span class="price">&#8377; 40</span>
+                    <button>Buy Now</button>
+             </div>
+             <div class="items">
+               <img src="/frontend/assests/onions.jpg" alt="" id="item-image" width="">
+                    <h4>Fresh Onions - local</h4>
+                    <span class="price">&#8377; 25</span>
+                    <button>Buy Now</button>
+             </div>
+            </div>
+        </div>
+            <div class="best-seller-container">
+            <div class="item">
+                <img src="/frontend/assests/masala.png" alt="" id="item-image">
+                <div class="contentadds">
+                    <h5>Masalas</h5>
+                    <h2>Spicy Masalas</h2>
+                    <button>View all</button>
+                </div>
+            </div>
+            <div class="items-list">
+             <div class="items">
+                <img src="/frontend/assests/achi-garam-masala.jpeg" alt="" id="item-image">
+                    <h4>Garam Masala</h4>
+                    <span class="price">&#8377; 64</span>
+                    <button>Buy Now</button>
+             </div>
+             <div class="items">
+                <img src="/frontend/assests/red-chilli-power.jpeg" alt="" id="item-image">
+                    <h4>Red Chilli Power</h4>
+                    <span class="price">&#8377; 35</span>
+                    <button>Buy Now</button>
+             </div>
+             <div class="items">
+               <img src="/frontend/assests/turmerticpower.jpeg" alt="" id="item-image">
+                    <h4>Turmaric Power</h4>
+                    <span class="price">&#8377; 25.2</span>
+                    <button>Buy Now</button>
+             </div>
+             <div class="items">
+               <img src="/frontend/assests/coriander-power.jpeg" alt="" id="item-image" width="">
+                    <h4>Coriander Power</h4>
+                    <span class="price">&#8377; 20</span>
+                    <button>Buy Now</button>
+             </div>
+            </div>
+        </div>
+            <div class="best-seller-container">
+            <div class="item">
+                <img src="/frontend/assests/meat.jpeg" alt="" id="item-image">
+                <div class="contentadds">
+                    <h5>Meat</h5>
+                    <h2>Raw Animal Food</h2>
+                    <button>View all</button>
+                </div>
+            </div>
+            <div class="items-list">
+             <div class="items">
+                <img src="/frontend/assests/salmonfish.jpeg" alt="" id="item-image">
+                    <h4>Fresh Salmon Fish - local</h4>
+                    <span class="price">&#8377; 999</span>
+                    <button>Buy Now</button>
+             </div>
+             <div class="items">
+                <img src="/frontend/assests/meat1.jpeg" alt="" id="item-image">
+                    <h4>Fresh Meat - local</h4>
+                    <span class="price">&#8377; 799</span>
+                    <button>Buy Now</button>
+             </div>
+             <div class="items">
+               <img src="/frontend/assests/chicken1.jpeg" alt="" id="item-image">
+                    <h4>Fresh Chicken legs</h4>
+                    <span class="price">&#8377; 259</span>
+                    <button>Buy Now</button>
+             </div>
+             <div class="items">
+               <img src="/frontend/assests/frawns1.jpeg" alt="" id="item-image" width="">
+                    <h4>Fresh Frawns - local</h4>
+                    <span class="price">&#8377; 299</span>
+                    <button>Buy Now</button>
+             </div>
+            </div>
+        </div>
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-box">
+                     <img src="/frontend/assests/logo/farm2home-logo.png" alt="">
+                      <p>
+                        Fresh groceries sourced directly from farmers and trusted sellers,
+                        delivered fast to your doorstep.
+                     </p>
+                 </div>
+                 <div class="footer-box">
+                    <h3>Explore</h3>
+                    <a href="home.html">Home</a>
+                    <a href="aboutus.html">About Us</a>
+                    <a href="categories.html">Categories</a>
+                    <a href="seller-dashboard.html">Become a Seller</a>
+                </div>
+                <div class="footer-box">
+                    <h3>Categories</h3>
+                    <a href="vegetable.html">Vegetables</a>
+                    <a href="#">Fruits</a>
+                    <a href="meat.html">Meat & Seafood</a>
+                    <a href="#">Masalas</a>
+                </div>
+                <div class="footer-box">
+                    <h3>Contact</h3>
+                    <p>📧 support@from2home.com</p>
+                    <p>📞 +91 98765 43210</p>
+                    <p>📍 India</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                © 2025 From2Home. All rights reserved.
+            </div>
+        </footer>
+        <script src="/frontend/js/search.js"></script>
+        <script src="/frontend/js/home.js"></script>
+    </body>
+</html>
